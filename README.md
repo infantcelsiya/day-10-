@@ -41,6 +41,16 @@ A full-stack workspace for team tasks, file attachments, AI summaries, notificat
 
    This creates an administrator only if that email is not already registered. Keep the password private and change it after signing in.
 
+## API tests
+
+Run the backend API tests with:
+
+```sh
+npm test --prefix backend
+```
+
+The current API exposes Register, Login, and Dashboard routes; there is no Analytics API route in this project yet.
+
 ## Environment variables
 
 See `backend/.env.example`. Secrets are used only by the backend and must never be placed in frontend environment variables. `VITE_API_URL` may be set in `frontend/.env` if the API is hosted at a different URL.
